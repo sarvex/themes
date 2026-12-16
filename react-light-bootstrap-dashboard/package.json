@@ -11,8 +11,8 @@
     "nouislider": "15.8.1",
     "perfect-scrollbar": "1.5.6",
     "react": "18.3.1",
-    "react-big-calendar": "1.18.0",
-    "react-bootstrap": "2.10.9",
+    "react-big-calendar": "1.20.0",
+    "react-bootstrap": "2.10.10",
     "react-bootstrap-sweetalert": "5.2.0",
     "react-bootstrap-switch": "15.5.3",
     "react-chartist": "0.14.4",
@@ -22,11 +22,11 @@
     "react-jvectormap": "0.0.16",
     "react-notification-system": "0.4.0",
     "react-router": "6.30.0",
-    "react-router-dom": "6.30.0",
+    "react-router-dom": "6.30.6",
     "react-scripts": "5.0.1",
-    "react-select": "5.10.1",
+    "react-select": "5.10.2",
     "react-stepzilla": "7.0.0",
-    "react-syntax-highlighter": "15.6.1",
+    "react-syntax-highlighter": "15.6.6",
     "react-table": "7.8.0",
     "react-tagsinput": "3.20.3",
     "wnumb": "1.2.0"
@@ -44,7 +44,7 @@
   "devDependencies": {
     "@types/googlemaps": "3.43.3",
     "@types/markerclustererplus": "2.1.33",
-    "@types/react": "18.3.20",
+    "@types/react": "18.3.33",
     "typescript": "5.4.5"
   },
   "browserslist": [
